@@ -5,11 +5,20 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc && vite build",
-    "preview": "vite preview"
+    "poc:basic": "tsx src/poc/01-basic.ts",
+    "poc:lazy": "tsx src/poc/02-lazy-computed.ts",
+    "poc:dynamic": "tsx src/poc/03-dynamic-deps.ts",
+    "poc:store": "tsx src/poc/04-store.ts",
+    "poc:async": "tsx src/poc/05-async-resource.ts",
+    "test": "vitest"
   },
   "devDependencies": {
+    "tsx": "^4.22.4",
     "typescript": "~6.0.2",
-    "vite": "^8.0.12"
+    "vite": "^8.0.12",
+    "vitest": "^4.1.9"
+  },
+  "dependencies": {
+    "signal-polyfill": "^0.2.2"
   }
 }
