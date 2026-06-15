@@ -5,11 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "poc:basic": "tsx src/poc/01-basic.ts",
-    "poc:lazy": "tsx src/poc/02-lazy-computed.ts",
-    "poc:dynamic": "tsx src/poc/03-dynamic-deps.ts",
-    "poc:store": "tsx src/poc/04-store.ts",
-    "poc:async": "tsx src/poc/05-async-resource.ts",
+    "poc:basic": "tsx src/methods/01-basic.ts",
+    "poc:lazy": "tsx src/methods/02-lazy-computed.ts",
+    "poc:dynamic": "tsx src/methods/03-dynamic-deps.ts",
+    "poc:store": "tsx src/methods/04-store.ts",
+    "poc:async": "tsx src/methods/05-async-resource.ts",
     "test": "vitest"
   },
   "devDependencies": {
